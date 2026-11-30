@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto-approve switch",
+    "description": "A one-click switch under the composer: puts the current session on Auto review (the model vets each tool call and lets it run without asking), and back to asking on the next click.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: auto-approve-widget
+      name: dsh-auto-approve-widget
